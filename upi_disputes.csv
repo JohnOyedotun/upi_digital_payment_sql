@@ -1,0 +1,251 @@
+dispute_id,txn_id,raised_on,reason,resolution,resolved_on
+1,1001441,2026-03-07,duplicate debit,open,
+2,1001357,2024-10-04,debited but not credited,open,
+3,1003050,2024-09-02,unauthorised,open,
+4,1003677,2026-03-08,unauthorised,refunded,2026-03-11
+5,1002503,2024-05-22,duplicate debit,refunded,2024-06-19
+6,1001858,2025-04-08,debited but not credited,open,
+7,1002542,2025-10-23,duplicate debit,refunded,2025-11-09
+8,1002582,2024-07-09,duplicate debit,refunded,2024-08-08
+9,1004583,2026-03-18,debited but not credited,open,
+10,1001187,2026-01-27,debited but not credited,refunded,2026-02-26
+11,1000738,2025-01-13,debited but not credited,refunded,2025-02-11
+12,1001736,2025-11-14,merchant did not deliver,refunded,2025-11-29
+13,1002906,2024-09-04,duplicate debit,refunded,2024-09-29
+14,1001785,2026-02-05,merchant did not deliver,refunded,2026-02-14
+15,1000811,2026-01-24,merchant did not deliver,refunded,2026-02-13
+16,1004094,2025-07-16,debited but not credited,refunded,2025-07-24
+17,1003451,2024-05-20,duplicate debit,open,
+18,1001995,2025-06-19,debited but not credited,open,
+19,1002045,2025-10-22,merchant did not deliver,refunded,2025-11-14
+20,1003141,2024-10-31,debited but not credited,refunded,2024-11-19
+21,1003416,2025-04-05,merchant did not deliver,rejected,2025-04-13
+22,1001381,2025-03-03,debited but not credited,open,
+23,1002628,2024-11-01,merchant did not deliver,rejected,2024-11-12
+24,1000578,2025-10-07,debited but not credited,refunded,2025-11-02
+25,1003357,2025-07-10,merchant did not deliver,rejected,2025-07-11
+26,1004386,2025-06-15,wrong amount,open,
+27,1001211,2025-04-30,duplicate debit,refunded,2025-05-08
+28,1002930,2024-05-13,unauthorised,rejected,2024-06-08
+29,1003544,2024-08-15,debited but not credited,rejected,2024-08-23
+30,1002500,2025-03-07,debited but not credited,open,
+31,1001559,2026-03-14,debited but not credited,refunded,2026-04-05
+32,1003370,2025-04-14,merchant did not deliver,refunded,2025-04-25
+33,1004747,2026-02-14,debited but not credited,refunded,2026-02-16
+34,1003585,2024-04-06,merchant did not deliver,refunded,2024-04-15
+35,1004957,2025-02-25,debited but not credited,open,
+36,1000008,2024-11-13,unauthorised,refunded,2024-11-24
+37,1001644,2024-07-07,duplicate debit,refunded,2024-08-04
+38,1002260,2024-12-04,wrong amount,refunded,2024-12-17
+39,1002361,2025-05-08,debited but not credited,open,
+40,1001926,2024-12-27,duplicate debit,refunded,2025-01-05
+41,1002468,2025-07-24,debited but not credited,rejected,2025-08-13
+42,1000845,2024-12-19,unauthorised,rejected,2025-01-08
+43,1003536,2024-07-25,merchant did not deliver,refunded,2024-08-10
+44,1003122,2025-10-29,debited but not credited,open,
+45,1002951,2025-11-06,debited but not credited,refunded,2025-11-11
+46,1001575,2024-04-27,debited but not credited,open,
+47,1001417,2024-11-18,debited but not credited,refunded,2024-12-18
+48,1004728,2025-02-07,duplicate debit,refunded,2025-02-08
+49,1003068,2025-04-15,debited but not credited,open,
+50,1001899,2024-05-07,debited but not credited,open,
+51,1000935,2026-03-06,merchant did not deliver,rejected,2026-04-04
+52,1004962,2025-10-04,wrong amount,open,
+53,1004599,2025-08-23,unauthorised,open,
+54,1004498,2024-12-13,debited but not credited,rejected,2025-01-04
+55,1001272,2025-08-24,debited but not credited,refunded,2025-09-23
+56,1001792,2026-01-18,duplicate debit,refunded,2026-02-12
+57,1003309,2024-10-03,merchant did not deliver,rejected,2024-10-17
+58,1003129,2026-03-16,debited but not credited,refunded,2026-03-18
+59,1001413,2024-05-12,merchant did not deliver,refunded,2024-05-15
+60,1001502,2024-10-26,unauthorised,open,
+61,1000699,2025-12-23,duplicate debit,refunded,2026-01-10
+62,1004681,2024-11-14,debited but not credited,refunded,2024-11-20
+63,1001308,2024-10-28,merchant did not deliver,refunded,2024-11-13
+64,1000308,2024-07-19,debited but not credited,rejected,2024-08-18
+65,1002981,2025-10-28,debited but not credited,open,
+66,1000130,2025-04-24,merchant did not deliver,refunded,2025-05-15
+67,1003208,2026-02-27,merchant did not deliver,refunded,2026-02-28
+68,1001869,2025-12-09,debited but not credited,open,
+69,1000172,2026-03-21,debited but not credited,refunded,2026-04-08
+70,1004231,2024-11-15,duplicate debit,refunded,2024-12-07
+71,1000905,2025-04-14,debited but not credited,refunded,2025-05-07
+72,1004499,2024-11-02,debited but not credited,refunded,2024-11-29
+73,1000003,2025-09-06,duplicate debit,open,
+74,1003554,2024-07-27,unauthorised,refunded,2024-08-19
+75,1004542,2024-08-16,debited but not credited,refunded,2024-09-07
+76,1003411,2025-09-03,wrong amount,refunded,2025-09-21
+77,1004107,2025-11-08,merchant did not deliver,refunded,2025-11-26
+78,1001816,2025-04-22,wrong amount,rejected,2025-04-30
+79,1003225,2024-05-13,wrong amount,refunded,2024-05-17
+80,1003809,2025-06-26,duplicate debit,refunded,2025-07-06
+81,1000240,2025-09-29,merchant did not deliver,refunded,2025-10-24
+82,1002640,2025-09-21,debited but not credited,refunded,2025-10-19
+83,1003710,2025-02-14,duplicate debit,refunded,2025-03-15
+84,1000224,2025-12-26,duplicate debit,rejected,2026-01-03
+85,1000117,2024-07-02,debited but not credited,refunded,2024-07-06
+86,1002718,2024-04-11,debited but not credited,refunded,2024-05-06
+87,1004013,2026-01-09,duplicate debit,refunded,2026-01-23
+88,1000832,2025-10-29,debited but not credited,refunded,2025-11-21
+89,1000450,2025-02-13,merchant did not deliver,open,
+90,1002142,2024-04-24,unauthorised,refunded,2024-04-25
+91,1000269,2024-05-19,merchant did not deliver,refunded,2024-06-06
+92,1002605,2025-06-06,debited but not credited,refunded,2025-06-21
+93,1000991,2025-11-21,debited but not credited,refunded,2025-11-29
+94,1001221,2024-12-22,debited but not credited,refunded,2024-12-23
+95,1000297,2024-04-25,debited but not credited,refunded,2024-05-02
+96,1002453,2024-06-28,debited but not credited,rejected,2024-07-16
+97,1002155,2024-08-07,debited but not credited,refunded,2024-08-19
+98,1001021,2025-11-05,duplicate debit,refunded,2025-11-11
+99,1001332,2025-06-06,wrong amount,open,
+100,1001425,2025-05-11,duplicate debit,refunded,2025-05-15
+101,1001699,2025-10-22,debited but not credited,open,
+102,1000705,2025-01-02,merchant did not deliver,open,
+103,1001432,2024-11-15,debited but not credited,refunded,2024-12-09
+104,1004773,2025-05-10,debited but not credited,rejected,2025-05-12
+105,1002313,2025-01-23,merchant did not deliver,refunded,2025-01-30
+106,1004174,2025-01-10,merchant did not deliver,refunded,2025-02-01
+107,1003406,2025-12-27,duplicate debit,open,
+108,1001707,2026-03-03,duplicate debit,open,
+109,1000214,2025-01-11,merchant did not deliver,refunded,2025-01-20
+110,1003166,2025-06-17,unauthorised,rejected,2025-07-03
+111,1004544,2026-04-12,debited but not credited,open,
+112,1001662,2025-07-29,duplicate debit,rejected,2025-08-08
+113,1002832,2025-04-13,debited but not credited,refunded,2025-05-08
+114,1003816,2025-02-08,debited but not credited,refunded,2025-02-15
+115,1004429,2024-09-24,merchant did not deliver,refunded,2024-10-03
+116,1001485,2025-08-11,merchant did not deliver,rejected,2025-08-12
+117,1000383,2025-01-23,merchant did not deliver,rejected,2025-02-22
+118,1003982,2024-09-18,unauthorised,refunded,2024-10-02
+119,1000582,2026-03-17,unauthorised,open,
+120,1001769,2025-03-21,unauthorised,refunded,2025-03-29
+121,1001524,2025-12-29,debited but not credited,open,
+122,1000786,2025-09-23,merchant did not deliver,refunded,2025-09-28
+123,1001434,2026-02-22,debited but not credited,refunded,2026-03-08
+124,1004719,2025-10-19,debited but not credited,open,
+125,1004139,2026-01-24,debited but not credited,refunded,2026-02-14
+126,1001331,2025-04-18,unauthorised,refunded,2025-05-08
+127,1002181,2024-05-03,debited but not credited,refunded,2024-05-17
+128,1002999,2024-12-27,debited but not credited,refunded,2025-01-17
+129,1001586,2024-05-21,debited but not credited,rejected,2024-06-03
+130,1001050,2025-01-07,debited but not credited,refunded,2025-01-10
+131,1000585,2026-01-29,merchant did not deliver,rejected,2026-02-03
+132,1004760,2025-10-31,debited but not credited,refunded,2025-11-08
+133,1003161,2025-07-26,duplicate debit,open,
+134,1003294,2025-09-24,merchant did not deliver,refunded,2025-10-07
+135,1001862,2025-08-05,debited but not credited,refunded,2025-08-07
+136,1004820,2025-10-03,debited but not credited,refunded,2025-10-05
+137,1000542,2025-11-03,debited but not credited,open,
+138,1003024,2025-12-05,debited but not credited,open,
+139,1004005,2025-12-28,unauthorised,open,
+140,1002207,2025-02-04,debited but not credited,refunded,2025-02-11
+141,1000281,2024-08-04,debited but not credited,open,
+142,1000067,2024-08-31,debited but not credited,refunded,2024-09-05
+143,1004726,2025-05-02,merchant did not deliver,refunded,2025-05-29
+144,1004094,2025-07-09,debited but not credited,open,
+145,1004666,2024-11-13,duplicate debit,open,
+146,1003896,2024-12-20,duplicate debit,rejected,2024-12-25
+147,1002850,2025-07-13,debited but not credited,refunded,2025-08-11
+148,1004528,2024-11-07,merchant did not deliver,refunded,2024-11-08
+149,1001779,2025-04-10,merchant did not deliver,open,
+150,1000153,2024-06-16,duplicate debit,rejected,2024-07-13
+151,1002744,2024-12-20,wrong amount,refunded,2025-01-01
+152,1003272,2025-10-29,duplicate debit,rejected,2025-11-06
+153,1002314,2024-12-10,merchant did not deliver,refunded,2024-12-14
+154,1001427,2025-09-09,merchant did not deliver,open,
+155,1001938,2025-02-15,debited but not credited,refunded,2025-02-28
+156,1004998,2025-11-04,merchant did not deliver,refunded,2025-12-04
+157,1001004,2025-08-27,debited but not credited,refunded,2025-09-05
+158,1002402,2024-08-27,wrong amount,refunded,2024-09-03
+159,1003357,2025-06-29,wrong amount,refunded,2025-07-10
+160,1003594,2024-06-21,debited but not credited,rejected,2024-07-10
+161,1000921,2025-08-06,debited but not credited,rejected,2025-09-04
+162,1002551,2025-07-15,merchant did not deliver,refunded,2025-08-05
+163,1002460,2025-11-30,merchant did not deliver,refunded,2025-12-02
+164,1002447,2026-03-17,duplicate debit,rejected,2026-03-26
+165,1002488,2024-10-15,duplicate debit,refunded,2024-10-20
+166,1001288,2024-04-23,wrong amount,rejected,2024-05-19
+167,1003981,2025-10-08,debited but not credited,refunded,2025-10-30
+168,1000650,2024-11-11,duplicate debit,open,
+169,1004711,2026-01-19,merchant did not deliver,refunded,2026-02-08
+170,1002783,2024-07-07,debited but not credited,open,
+171,1004753,2025-12-31,debited but not credited,refunded,2026-01-15
+172,1001008,2025-03-29,wrong amount,rejected,2025-04-11
+173,1002384,2024-08-23,merchant did not deliver,rejected,2024-09-09
+174,1002897,2024-09-16,debited but not credited,refunded,2024-10-02
+175,1004324,2025-05-31,merchant did not deliver,refunded,2025-06-25
+176,1000815,2024-05-24,merchant did not deliver,rejected,2024-06-08
+177,1002750,2024-07-29,debited but not credited,open,
+178,1000725,2025-06-25,merchant did not deliver,open,
+179,1002445,2024-10-02,wrong amount,rejected,2024-10-05
+180,1004348,2026-01-19,debited but not credited,refunded,2026-01-29
+181,1003073,2024-12-21,debited but not credited,open,
+182,1004214,2026-03-24,merchant did not deliver,refunded,2026-03-31
+183,1002334,2025-10-26,debited but not credited,rejected,2025-11-05
+184,1002088,2025-04-10,merchant did not deliver,rejected,2025-04-12
+185,1000849,2026-03-10,merchant did not deliver,refunded,2026-03-30
+186,1001318,2025-08-20,debited but not credited,refunded,2025-08-22
+187,1001716,2025-09-23,merchant did not deliver,rejected,2025-09-27
+188,1000377,2025-12-25,debited but not credited,refunded,2025-12-31
+189,1004901,2025-08-16,debited but not credited,rejected,2025-09-07
+190,1001058,2024-08-21,wrong amount,rejected,2024-08-28
+191,1003979,2025-08-22,unauthorised,open,
+192,1003169,2025-02-16,duplicate debit,refunded,2025-02-17
+193,1004524,2025-01-30,duplicate debit,refunded,2025-02-21
+194,1003051,2025-04-13,debited but not credited,refunded,2025-05-02
+195,1003707,2026-01-17,merchant did not deliver,rejected,2026-02-12
+196,1000512,2025-05-22,duplicate debit,rejected,2025-05-29
+197,1000953,2025-11-06,debited but not credited,refunded,2025-11-21
+198,1001575,2024-04-21,debited but not credited,refunded,2024-05-17
+199,1003724,2025-10-20,wrong amount,rejected,2025-11-03
+200,1002170,2024-05-30,duplicate debit,refunded,2024-05-31
+201,1002471,2025-12-01,merchant did not deliver,rejected,2025-12-20
+202,1004672,2025-08-03,debited but not credited,refunded,2025-08-23
+203,1001137,2025-10-18,debited but not credited,refunded,2025-11-10
+204,1001568,2024-07-18,debited but not credited,refunded,2024-07-20
+205,1004738,2024-05-31,debited but not credited,refunded,2024-06-07
+206,1000728,2026-04-04,unauthorised,refunded,2026-04-08
+207,1004486,2025-07-04,debited but not credited,open,
+208,1001568,2024-08-03,debited but not credited,refunded,2024-08-31
+209,1001962,2024-04-15,debited but not credited,refunded,2024-04-27
+210,1002013,2025-09-12,debited but not credited,refunded,2025-10-04
+211,1003573,2025-07-11,unauthorised,refunded,2025-08-06
+212,1000221,2025-04-27,debited but not credited,open,
+213,1001847,2024-09-30,unauthorised,open,
+214,1002097,2025-10-13,debited but not credited,refunded,2025-11-04
+215,1002580,2025-06-23,debited but not credited,rejected,2025-07-22
+216,1004995,2025-10-13,debited but not credited,refunded,2025-10-30
+217,1004931,2024-12-18,wrong amount,refunded,2024-12-26
+218,1003065,2025-11-29,unauthorised,refunded,2025-12-26
+219,1004691,2025-06-26,unauthorised,open,
+220,1002701,2025-01-03,duplicate debit,rejected,2025-01-04
+221,1002817,2025-01-01,wrong amount,refunded,2025-01-09
+222,1001439,2024-07-11,debited but not credited,refunded,2024-07-14
+223,1004811,2026-04-04,debited but not credited,open,
+224,1004275,2025-08-05,unauthorised,rejected,2025-08-30
+225,1000787,2024-09-11,wrong amount,refunded,2024-10-05
+226,1003832,2024-05-14,duplicate debit,refunded,2024-05-20
+227,1004058,2024-08-10,debited but not credited,rejected,2024-08-14
+228,1001348,2024-11-21,debited but not credited,refunded,2024-12-07
+229,1002300,2025-01-29,debited but not credited,refunded,2025-02-13
+230,1002851,2026-04-16,debited but not credited,open,
+231,1003306,2025-08-26,debited but not credited,open,
+232,1003224,2024-10-02,merchant did not deliver,refunded,2024-10-19
+233,1004283,2025-12-22,wrong amount,refunded,2026-01-08
+234,1002336,2025-12-16,merchant did not deliver,rejected,2026-01-01
+235,1000780,2024-06-16,merchant did not deliver,refunded,2024-07-12
+236,1001672,2025-12-17,unauthorised,refunded,2026-01-10
+237,1002336,2026-01-07,debited but not credited,refunded,2026-01-29
+238,1000979,2025-07-17,duplicate debit,refunded,2025-07-26
+239,1001102,2026-01-07,duplicate debit,refunded,2026-01-28
+240,1000912,2025-11-03,debited but not credited,refunded,2025-11-07
+241,1004070,2025-02-25,unauthorised,refunded,2025-03-11
+242,1001286,2025-03-04,unauthorised,refunded,2025-03-15
+243,1004651,2026-01-13,duplicate debit,refunded,2026-02-10
+244,1004343,2024-04-25,debited but not credited,refunded,2024-04-29
+245,1004957,2025-02-26,debited but not credited,refunded,2025-02-27
+246,1004264,2026-02-26,debited but not credited,open,
+247,1003982,2024-10-10,debited but not credited,refunded,2024-11-07
+248,1002124,2026-03-19,debited but not credited,rejected,2026-04-10
+249,1003639,2025-09-12,merchant did not deliver,refunded,2025-09-21
+250,1002716,2025-12-01,debited but not credited,rejected,2025-12-20

@@ -1,0 +1,301 @@
+merchant_id,merchant_name,category,city,is_small_merchant
+9001,Pragati Foods,Grocery,Mumbai,1
+9002,Tarang Enterprises,Food & Dining,Mumbai,1
+9003,Anant Works,Grocery,Kolkata,1
+9004,Sahyog Enterprises,Pharmacy,Mumbai,0
+9005,Nila Systems,Recharge,Hyderabad,1
+9006,Shakti Agro,Grocery,Nagpur,0
+9007,Pragati Works,Food & Dining,Chennai,1
+9008,Kiran Mart,Utilities,Delhi,1
+9009,Vriddhi Retail,Grocery,Mumbai,1
+9010,Dhara Supplies,Grocery,Chennai,1
+9011,Shakti Services,Utilities,Jaipur,0
+9012,Kiran Works,Clothing,Mumbai,1
+9013,Tarang Foods,Transport,Bengaluru,1
+9014,Ekta Mart,Grocery,Mumbai,0
+9015,Sahyog Supplies,Fuel,Delhi,1
+9016,Navya Logistics,Clothing,Delhi,0
+9017,Suvidha Foods,Utilities,Delhi,0
+9018,Shakti Industries,Fuel,Hyderabad,1
+9019,Dhara Foods,Food & Dining,Chennai,1
+9020,Utkarsh Retail,Food & Dining,Delhi,0
+9021,Saral Foods,Grocery,Noida,1
+9022,Sahyog Retail,Utilities,Pune,1
+9023,Ekta Textiles,Grocery,Kochi,1
+9024,Ekta Industries,Grocery,Delhi,1
+9025,Dhara Retail,Grocery,Mumbai,1
+9026,Ekta Enterprises,Transport,Mumbai,0
+9027,Pragati Agro,Pharmacy,Ahmedabad,0
+9028,Shakti Enterprises,Transport,Delhi,1
+9029,Anant Supplies,Pharmacy,Vadodara,1
+9030,Tarang Retail,Recharge,Ranchi,0
+9031,Suvidha Traders,Clothing,Bhopal,1
+9032,Ekta Agro,Grocery,Delhi,0
+9033,Dhara Retail,Electronics,Bengaluru,0
+9034,Suvidha Supplies,Grocery,Mumbai,0
+9035,Navya Services,Pharmacy,Varanasi,1
+9036,Pragati Textiles,Fuel,Gurugram,0
+9037,Navya Industries,Clothing,Bengaluru,1
+9038,Sahyog Ventures,Food & Dining,Nagpur,1
+9039,Ekta Ventures,Grocery,Delhi,1
+9040,Kiran Agro,Food & Dining,Bhopal,0
+9041,Kiran Mart,Grocery,Kolkata,0
+9042,Saral Traders,Food & Dining,Nagpur,1
+9043,Pragati Agro,Grocery,Delhi,1
+9044,Kiran Retail,Transport,Ahmedabad,1
+9045,Kiran Works,Food & Dining,Delhi,1
+9046,Tarang Agro,Fuel,Gurugram,1
+9047,Suvidha Works,Pharmacy,Gaya,1
+9048,Tarang Ventures,Recharge,Ranchi,0
+9049,Sahyog Retail,Transport,Coimbatore,0
+9050,Anant Traders,Food & Dining,Lucknow,1
+9051,Aarohi Mart,Recharge,Kolkata,0
+9052,Pragati Textiles,Grocery,Coimbatore,0
+9053,Vriddhi Retail,Food & Dining,Mumbai,1
+9054,Kiran Enterprises,Recharge,Warangal,0
+9055,Pragati Systems,Fuel,Bhopal,0
+9056,Pragati Foods,Education,Kolkata,0
+9057,Dhara Supplies,Grocery,Kolkata,1
+9058,Sahyog Services,Clothing,Nashik,1
+9059,Aarohi Systems,Pharmacy,Delhi,0
+9060,Suvidha Mart,Grocery,Mumbai,1
+9061,Sahyog Retail,Transport,Bengaluru,1
+9062,Saral Services,Food & Dining,Hyderabad,0
+9063,Kiran Ventures,Electronics,Ludhiana,1
+9064,Vriddhi Ventures,Education,Visakhapatnam,0
+9065,Nila Works,Fuel,Mumbai,1
+9066,Suvidha Industries,Grocery,Delhi,0
+9067,Ekta Systems,Education,Hyderabad,0
+9068,Utkarsh Works,Grocery,Chennai,1
+9069,Vriddhi Traders,Electronics,Vijayawada,1
+9070,Utkarsh Logistics,Grocery,Kolkata,0
+9071,Shakti Systems,Transport,Coimbatore,1
+9072,Sahyog Works,Clothing,Ahmedabad,0
+9073,Pragati Logistics,Grocery,Thiruvananthapuram,1
+9074,Shakti Services,Fuel,Jammu,1
+9075,Navya Supplies,Clothing,Jaipur,1
+9076,Anant Works,Grocery,Mumbai,0
+9077,Ekta Logistics,Grocery,Mumbai,0
+9078,Nila Industries,Recharge,Bhopal,1
+9079,Ekta Agro,Recharge,Jaipur,0
+9080,Anant Logistics,Grocery,Kolkata,1
+9081,Saral Works,Utilities,Delhi,1
+9082,Anant Supplies,Food & Dining,Delhi,1
+9083,Utkarsh Industries,Education,Chennai,0
+9084,Navya Services,Pharmacy,Delhi,1
+9085,Kiran Services,Grocery,Mumbai,1
+9086,Ekta Services,Utilities,Vadodara,1
+9087,Pragati Enterprises,Clothing,Agra,1
+9088,Saral Textiles,Recharge,Delhi,1
+9089,Pragati Supplies,Clothing,Lucknow,1
+9090,Anant Traders,Transport,Bengaluru,1
+9091,Sahyog Foods,Food & Dining,Delhi,0
+9092,Aarohi Supplies,Food & Dining,Hyderabad,0
+9093,Anant Agro,Recharge,Gaya,0
+9094,Suvidha Ventures,Recharge,Hyderabad,1
+9095,Tarang Traders,Fuel,Hyderabad,1
+9096,Kiran Ventures,Electronics,Delhi,0
+9097,Nila Supplies,Clothing,Jaipur,1
+9098,Anant Logistics,Utilities,Jodhpur,1
+9099,Tarang Retail,Education,Gaya,0
+9100,Tarang Mart,Fuel,Jaipur,1
+9101,Vriddhi Industries,Transport,Mumbai,1
+9102,Dhara Foods,Electronics,Mumbai,1
+9103,Navya Mart,Clothing,Delhi,1
+9104,Utkarsh Logistics,Grocery,Delhi,0
+9105,Aarohi Supplies,Grocery,Jodhpur,1
+9106,Aarohi Traders,Grocery,Mysuru,0
+9107,Tarang Mart,Grocery,Mumbai,1
+9108,Pragati Supplies,Fuel,Mumbai,1
+9109,Pragati Mart,Grocery,Siliguri,1
+9110,Kiran Traders,Grocery,Surat,0
+9111,Anant Ventures,Grocery,Ahmedabad,1
+9112,Pragati Agro,Grocery,Guwahati,1
+9113,Tarang Foods,Utilities,Delhi,1
+9114,Anant Textiles,Grocery,Chennai,1
+9115,Vriddhi Supplies,Grocery,Nashik,1
+9116,Nila Works,Grocery,Ahmedabad,1
+9117,Shakti Supplies,Recharge,Delhi,1
+9118,Utkarsh Enterprises,Clothing,Jammu,0
+9119,Ekta Foods,Transport,Surat,1
+9120,Saral Retail,Food & Dining,Kolkata,1
+9121,Pragati Ventures,Recharge,Hyderabad,0
+9122,Kiran Services,Fuel,Hyderabad,1
+9123,Navya Traders,Fuel,Delhi,1
+9124,Shakti Enterprises,Utilities,Ahmedabad,1
+9125,Vriddhi Logistics,Grocery,Kolkata,1
+9126,Sahyog Systems,Grocery,Mumbai,1
+9127,Suvidha Works,Food & Dining,Indore,1
+9128,Utkarsh Industries,Food & Dining,Kolkata,1
+9129,Shakti Logistics,Transport,Pune,1
+9130,Nila Services,Food & Dining,Pune,1
+9131,Dhara Enterprises,Transport,Chandigarh,0
+9132,Suvidha Logistics,Transport,Mumbai,1
+9133,Tarang Retail,Food & Dining,Ahmedabad,1
+9134,Kiran Logistics,Food & Dining,Bengaluru,1
+9135,Saral Mart,Electronics,Jaipur,1
+9136,Saral Mart,Food & Dining,Hyderabad,1
+9137,Dhara Supplies,Utilities,Kolkata,1
+9138,Suvidha Agro,Education,Pune,0
+9139,Shakti Textiles,Utilities,Vadodara,0
+9140,Navya Services,Utilities,Ahmedabad,1
+9141,Dhara Systems,Grocery,Chennai,1
+9142,Anant Traders,Fuel,Bengaluru,0
+9143,Sahyog Foods,Fuel,Pune,1
+9144,Ekta Logistics,Grocery,Mumbai,1
+9145,Anant Agro,Grocery,Delhi,0
+9146,Sahyog Retail,Electronics,Chennai,0
+9147,Nila Agro,Utilities,Delhi,0
+9148,Kiran Logistics,Grocery,Mumbai,0
+9149,Tarang Services,Grocery,Delhi,0
+9150,Suvidha Logistics,Fuel,Mumbai,1
+9151,Suvidha Logistics,Electronics,Mumbai,1
+9152,Sahyog Textiles,Grocery,Visakhapatnam,0
+9153,Vriddhi Works,Food & Dining,Kanpur,1
+9154,Utkarsh Textiles,Education,Delhi,1
+9155,Navya Agro,Utilities,Cuttack,0
+9156,Dhara Systems,Transport,Nagpur,0
+9157,Ekta Services,Grocery,Delhi,1
+9158,Aarohi Works,Clothing,Hyderabad,1
+9159,Tarang Agro,Transport,Bengaluru,1
+9160,Saral Agro,Utilities,Mumbai,0
+9161,Anant Agro,Food & Dining,Chennai,1
+9162,Ekta Supplies,Grocery,Coimbatore,0
+9163,Tarang Systems,Transport,Kolkata,0
+9164,Suvidha Agro,Grocery,Kolkata,0
+9165,Suvidha Works,Grocery,Ahmedabad,0
+9166,Kiran Retail,Recharge,Hyderabad,1
+9167,Ekta Foods,Education,Siliguri,0
+9168,Ekta Agro,Transport,Mumbai,1
+9169,Tarang Textiles,Transport,Coimbatore,0
+9170,Kiran Enterprises,Food & Dining,Bengaluru,1
+9171,Anant Industries,Food & Dining,Indore,1
+9172,Aarohi Services,Clothing,Hyderabad,1
+9173,Utkarsh Works,Grocery,Jammu,1
+9174,Nila Enterprises,Grocery,Delhi,1
+9175,Dhara Textiles,Utilities,Chennai,1
+9176,Pragati Services,Grocery,Surat,1
+9177,Utkarsh Systems,Food & Dining,Kolkata,1
+9178,Navya Foods,Grocery,Mumbai,1
+9179,Utkarsh Foods,Food & Dining,Delhi,1
+9180,Vriddhi Systems,Grocery,Pune,1
+9181,Tarang Traders,Recharge,Indore,1
+9182,Aarohi Enterprises,Grocery,Kolkata,0
+9183,Nila Works,Grocery,Gurugram,1
+9184,Anant Textiles,Fuel,Mangaluru,1
+9185,Sahyog Retail,Clothing,Delhi,1
+9186,Dhara Services,Pharmacy,Hyderabad,1
+9187,Tarang Foods,Pharmacy,Hyderabad,0
+9188,Nila Enterprises,Recharge,Indore,1
+9189,Navya Services,Electronics,Mumbai,1
+9190,Sahyog Works,Grocery,Pune,1
+9191,Nila Services,Recharge,Mumbai,1
+9192,Dhara Retail,Grocery,Bengaluru,0
+9193,Dhara Enterprises,Grocery,Lucknow,0
+9194,Utkarsh Mart,Food & Dining,Kochi,1
+9195,Tarang Logistics,Grocery,Guwahati,1
+9196,Ekta Enterprises,Grocery,Ahmedabad,1
+9197,Anant Foods,Recharge,Bengaluru,1
+9198,Anant Foods,Electronics,Bengaluru,1
+9199,Aarohi Industries,Recharge,Delhi,1
+9200,Anant Textiles,Transport,Ranchi,1
+9201,Saral Agro,Food & Dining,Bengaluru,1
+9202,Nila Services,Food & Dining,Kolkata,1
+9203,Shakti Foods,Recharge,Indore,1
+9204,Saral Works,Transport,Mumbai,0
+9205,Aarohi Traders,Grocery,Ahmedabad,0
+9206,Ekta Systems,Food & Dining,Indore,1
+9207,Suvidha Agro,Food & Dining,Lucknow,1
+9208,Ekta Enterprises,Utilities,Visakhapatnam,1
+9209,Kiran Enterprises,Food & Dining,Nagpur,1
+9210,Kiran Logistics,Food & Dining,Coimbatore,0
+9211,Vriddhi Agro,Food & Dining,Pune,1
+9212,Sahyog Traders,Transport,Varanasi,1
+9213,Shakti Foods,Pharmacy,Mumbai,0
+9214,Saral Industries,Transport,Jammu,0
+9215,Tarang Services,Clothing,Mumbai,0
+9216,Navya Industries,Utilities,Delhi,1
+9217,Kiran Retail,Grocery,Delhi,1
+9218,Saral Ventures,Transport,Bengaluru,0
+9219,Suvidha Services,Grocery,Mumbai,1
+9220,Suvidha Industries,Grocery,Jaipur,0
+9221,Anant Retail,Transport,Nashik,0
+9222,Vriddhi Industries,Clothing,Ludhiana,1
+9223,Utkarsh Foods,Grocery,Ludhiana,1
+9224,Pragati Works,Food & Dining,Chennai,0
+9225,Suvidha Textiles,Transport,Kolkata,0
+9226,Kiran Agro,Utilities,Delhi,1
+9227,Vriddhi Foods,Grocery,Kolkata,1
+9228,Ekta Foods,Grocery,Bengaluru,1
+9229,Ekta Works,Food & Dining,Bhopal,1
+9230,Suvidha Retail,Utilities,Madurai,1
+9231,Ekta Mart,Food & Dining,Mumbai,1
+9232,Kiran Foods,Fuel,Kolkata,1
+9233,Anant Mart,Transport,Bengaluru,0
+9234,Aarohi Industries,Fuel,Patna,1
+9235,Anant Mart,Electronics,Lucknow,1
+9236,Anant Industries,Electronics,Surat,0
+9237,Shakti Ventures,Clothing,Kochi,0
+9238,Sahyog Logistics,Fuel,Gaya,1
+9239,Navya Logistics,Grocery,Mumbai,0
+9240,Aarohi Industries,Utilities,Bengaluru,1
+9241,Dhara Industries,Food & Dining,Ahmedabad,1
+9242,Pragati Ventures,Grocery,Kolkata,1
+9243,Tarang Industries,Recharge,Kolkata,1
+9244,Nila Enterprises,Education,Pune,0
+9245,Anant Traders,Utilities,Vadodara,0
+9246,Dhara Services,Utilities,Mumbai,0
+9247,Navya Mart,Grocery,Pune,1
+9248,Dhara Mart,Food & Dining,Pune,0
+9249,Kiran Mart,Food & Dining,Mumbai,1
+9250,Suvidha Logistics,Transport,Delhi,0
+9251,Vriddhi Agro,Food & Dining,Kochi,0
+9252,Ekta Mart,Fuel,Ludhiana,1
+9253,Dhara Systems,Food & Dining,Kolkata,0
+9254,Navya Systems,Grocery,Delhi,1
+9255,Aarohi Industries,Utilities,Delhi,1
+9256,Aarohi Works,Education,Chandigarh,1
+9257,Shakti Retail,Food & Dining,Madurai,1
+9258,Pragati Foods,Education,Vijayawada,0
+9259,Vriddhi Mart,Recharge,Chennai,0
+9260,Sahyog Services,Clothing,Bhopal,1
+9261,Sahyog Logistics,Grocery,Pune,0
+9262,Tarang Supplies,Recharge,Delhi,1
+9263,Navya Enterprises,Electronics,Mumbai,1
+9264,Dhara Agro,Food & Dining,Delhi,1
+9265,Navya Industries,Food & Dining,Ahmedabad,1
+9266,Nila Ventures,Transport,Chennai,0
+9267,Suvidha Logistics,Electronics,Kochi,1
+9268,Ekta Supplies,Utilities,Mumbai,0
+9269,Tarang Textiles,Recharge,Mumbai,0
+9270,Dhara Textiles,Pharmacy,Mumbai,0
+9271,Dhara Services,Food & Dining,Delhi,1
+9272,Tarang Agro,Grocery,Warangal,0
+9273,Anant Retail,Pharmacy,Kolkata,1
+9274,Pragati Ventures,Grocery,Bengaluru,1
+9275,Sahyog Enterprises,Recharge,Kochi,1
+9276,Vriddhi Logistics,Pharmacy,Kolkata,0
+9277,Ekta Services,Transport,Chennai,1
+9278,Tarang Services,Grocery,Surat,1
+9279,Sahyog Enterprises,Fuel,Bengaluru,0
+9280,Anant Foods,Grocery,Delhi,1
+9281,Saral Foods,Food & Dining,Lucknow,1
+9282,Anant Works,Fuel,Chennai,1
+9283,Shakti Services,Transport,Patna,0
+9284,Utkarsh Logistics,Grocery,Bhopal,1
+9285,Vriddhi Logistics,Food & Dining,Kolkata,1
+9286,Navya Works,Transport,Vadodara,1
+9287,Kiran Ventures,Grocery,Surat,1
+9288,Anant Enterprises,Grocery,Vijayawada,0
+9289,Navya Services,Food & Dining,Surat,0
+9290,Pragati Mart,Grocery,Madurai,1
+9291,Pragati Foods,Utilities,Ahmedabad,1
+9292,Utkarsh Traders,Clothing,Mumbai,0
+9293,Tarang Works,Grocery,Delhi,1
+9294,Utkarsh Enterprises,Fuel,Nagpur,1
+9295,Pragati Industries,Fuel,Gurugram,1
+9296,Dhara Ventures,Transport,Delhi,0
+9297,Sahyog Systems,Food & Dining,Hyderabad,1
+9298,Sahyog Agro,Transport,Lucknow,1
+9299,Sahyog Industries,Food & Dining,Delhi,1
+9300,Tarang Mart,Grocery,Hyderabad,1
